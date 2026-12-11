@@ -1,5 +1,7 @@
 const goal = "kaka";
 
+let board = document.getElementById("board");
+let error = document.getElementById("error");
 let all_words;
 let guesses;
 let guess = "";
@@ -8,6 +10,8 @@ let won = false;
 fetch("negybetus.txt")
   .then((response) => response.text())
   .then(initGame);
+
+document.addEventListener("keydown", onKeyDown);
 
 function initGame(wordlist) {
   all_words = wordlist.split("\n");
@@ -35,7 +39,6 @@ function initGame(wordlist) {
     ];
   guesses = [todays_word];
   updateBoard();
-  document.addEventListener("keydown", onKeyDown);
 }
 
 function hasNeighborIn(word, words) {
@@ -91,16 +94,24 @@ function addLetter(letter) {
 
 function removeLetter() {
   guess = guess.slice(0, -1);
+  clearError();
 }
 
 function submitGuess() {
   if (guess.length < 4) {
     return;
   }
-  if (!isNeighbor(guess, guesses[guesses.length - 1])) {
+  if (!all_words.includes(guess)) {
+    showError("Ismeretlen szó.");
     return;
   }
-  if (!all_words.includes(guess)) {
+  if (!isNeighbor(guess, guesses[guesses.length - 1])) {
+    showError("Nem 1 betű különbség.");
+    return;
+  }
+  if (guesses.includes(guess)) {
+    guesses = guesses.slice(0, guesses.indexOf(guess) + 1);
+    guess = "";
     return;
   }
   guesses.push(guess);
@@ -112,6 +123,28 @@ function submitGuess() {
 }
 
 function updateBoard() {
-  document.getElementById("board").innerText =
-    guesses.join("\n") + "\n" + guess;
+  let table = document.createElement("table");
+  let last_row = won ? [] : [guess];
+  for (let word of guesses.concat(last_row)) {
+    let row = table.insertRow();
+    for (let i = 0; i < 4; i++) {
+      let cell = row.insertCell();
+      cell.innerText = word[i] || " ";
+      if (word[i] === goal[i] && word !== guess) {
+        cell.classList.add("poopy");
+      }
+    }
+  }
+  board.innerHTML = "";
+  board.appendChild(table);
+}
+
+function showError(message) {
+  error.innerText = message;
+  board.classList.add("shake");
+  setTimeout(() => board.classList.remove("shake"), 500);
+}
+
+function clearError() {
+  error.innerText = "";
 }

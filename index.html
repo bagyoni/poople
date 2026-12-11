@@ -1,8 +1,50 @@
 <!doctype html>
 <html>
-  <head> </head>
+  <head>
+    <style>
+      h2 {
+        font-family: sans-serif;
+      }
+      td {
+        text-transform: uppercase;
+        text-align: center;
+        font-size: min(10vw, 2.5rem);
+        font-family: sans-serif;
+        border: 2px solid black;
+        width: min(20vw, 4rem);
+        height: min(20vw, 4rem);
+      }
+      .poopy {
+        background-color: sienna;
+        color: white;
+      }
+      table {
+        border-spacing: 0.5rem;
+        margin: auto;
+      }
+      #error {
+        font-family: sans-serif;
+        text-align: center;
+      }
+      .shake {
+        animation: shake-anim 0.1s;
+        animation-iteration-count: 2;
+      }
+      @keyframes shake-anim {
+        0% {
+          transform: translate(0.5rem, 0rem);
+        }
+        50% {
+          transform: translate(-0.5rem, 0rem);
+        }
+      }
+    </style>
+  </head>
   <body>
-    <script src="poople.js"></script>
-    <pre id="board"></pre>
+    <script src="poople.js" defer></script>
+    <h2>Sz💩rdle</h2>
+    <hr />
+    <div id="board"></div>
+    <div id="error"></div>
   </body>
 </html>
