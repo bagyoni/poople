@@ -232,6 +232,8 @@ arra
 ásol
 ásom
 ásóm
+ásón
+ásót
 ásóz
 ássa
 assz
@@ -2836,6 +2838,7 @@ tele
 teli
 téli
 telj
+tell
 teló
 telő
 telt
@@ -2898,6 +2901,7 @@ told
 tőle
 tolj
 toll
+toló
 tolt
 tölt
 tömb
@@ -2944,6 +2948,7 @@ tűit
 tűje
 tűké
 túli
+tüll
 tűnj
 tűnk
 tűnő
