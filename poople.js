@@ -1,10 +1,13 @@
 const goal = "kaka";
+const keys = ["öüó⌫", "qwertzuiopőú↵", "asdfghjkléáű", "íyxcvbnm"];
 
 let board = document.getElementById("board");
 let error = document.getElementById("error");
+let keyboard = document.getElementById("keyboard");
 let all_words;
 let guesses;
 let guess = "";
+let min_steps;
 let won = false;
 
 fetch("negybetus.txt")
@@ -12,6 +15,7 @@ fetch("negybetus.txt")
   .then(initGame);
 
 document.addEventListener("keydown", onKeyDown);
+initKeyboard();
 
 function initGame(wordlist) {
   all_words = wordlist.split("\n");
@@ -27,17 +31,18 @@ function initGame(wordlist) {
     levels.push(more_neighbors);
     all_neighbors = all_neighbors.map((flag, i) => flag || more_neighbors[i]);
   } while (more_neighbors.includes(true));
+  let low_levels = levels.slice(0, 3);
   let puzzle_pool = all_words
     .filter(
-      (_, i) =>
-        all_neighbors[i] && levels.slice(0, 3).every((level) => !level[i]),
+      (_, i) => all_neighbors[i] && low_levels.every((level) => !level[i]),
     )
     .sort((a, b) => hash(a) - hash(b));
-  let todays_word =
-    puzzle_pool[
-      Math.floor(new Date() / (1000 * 60 * 60 * 24)) % puzzle_pool.length
-    ];
+  let today = Math.floor(new Date() / (1000 * 60 * 60 * 24));
+  let todays_word = puzzle_pool[today % puzzle_pool.length];
   guesses = [todays_word];
+  min_steps =
+    levels.findIndex((level) => level[all_words.indexOf(todays_word)]) + 1;
+  console.log(min_steps);
   updateBoard();
 }
 
@@ -79,11 +84,11 @@ function processKey(key) {
     addLetter(key);
     return;
   }
-  if (key === "backspace") {
+  if (key === "backspace" || key === "⌫") {
     removeLetter();
     return;
   }
-  if (key === "enter") {
+  if (key === "enter" || key === "↵") {
     submitGuess();
   }
 }
@@ -117,26 +122,27 @@ function submitGuess() {
   guesses.push(guess);
   if (guess === goal) {
     won = true;
-    alert("nyertél");
   }
   guess = "";
 }
 
 function updateBoard() {
   let table = document.createElement("table");
-  let last_row = won ? [] : [guess];
-  for (let word of guesses.concat(last_row)) {
+  let rows = guesses.concat(won ? [] : [guess]);
+  for (let i = 0; i < rows.length; i++) {
+    let word = rows[i];
     let row = table.insertRow();
-    for (let i = 0; i < 4; i++) {
+    for (let j = 0; j < 4; j++) {
       let cell = row.insertCell();
-      cell.innerText = word[i] || " ";
-      if (word[i] === goal[i] && word !== guess) {
+      cell.innerText = word[j] || " ";
+      if (word[j] === goal[j] && i < guesses.length) {
         cell.classList.add("poopy");
       }
     }
   }
   board.innerHTML = "";
   board.appendChild(table);
+  error.scrollIntoView({ behavior: "smooth" });
 }
 
 function showError(message) {
@@ -147,4 +153,20 @@ function showError(message) {
 
 function clearError() {
   error.innerText = "";
+}
+
+function initKeyboard() {
+  for (let row of keys) {
+    let div = document.createElement("div");
+    for (let key of row) {
+      let button = document.createElement("button");
+      button.innerText = key;
+      button.onclick = function () {
+        processKey(key);
+        updateBoard();
+      };
+      div.appendChild(button);
+    }
+    keyboard.appendChild(div);
+  }
 }

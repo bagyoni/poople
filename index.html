@@ -2,17 +2,20 @@
 <html>
   <head>
     <style>
+      body {
+        background: beige;
+      }
       h2 {
         font-family: sans-serif;
       }
       td {
         text-transform: uppercase;
         text-align: center;
-        font-size: min(10vw, 2.5rem);
+        font-size: min(10vw, 2rem);
         font-family: sans-serif;
         border: 2px solid black;
-        width: min(20vw, 4rem);
-        height: min(20vw, 4rem);
+        width: min(20vw, 3.5rem);
+        height: min(20vw, 3.5rem);
       }
       .poopy {
         background-color: sienna;
@@ -22,9 +25,36 @@
         border-spacing: 0.5rem;
         margin: auto;
       }
+      #board {
+        min-height: 50vh;
+      }
       #error {
         font-family: sans-serif;
         text-align: center;
+      }
+      #keyboard {
+        position: sticky;
+        width: 100%;
+        bottom: 0;
+        background: beige;
+      }
+      #keyboard div {
+        display: flex;
+        justify-content: center;
+      }
+      #keyboard button {
+        text-transform: uppercase;
+        font-family: monospace;
+        font-size: min(4vw, 1.2rem);
+        margin: 0.2rem;
+        width: min(6vw, 3rem);
+        height: min(6vw, 3rem);
+        background-color: lightgray;
+        color: black;
+        border: none;
+      }
+      #keyboard button:hover {
+        background-color: white;
       }
       .shake {
         animation: shake-anim 0.1s;
@@ -46,5 +76,6 @@
     <hr />
     <div id="board"></div>
     <div id="error"></div>
+    <div id="keyboard"></div>
   </body>
 </html>
