@@ -122,8 +122,8 @@ function submitGuess() {
   if (guess === goal) {
     won = true;
     alert(
-      "Győztél.\n" +
-        `${guesses.length - 1} lépésben oldottad meg.\n` +
+      "Gratulálok, megoldottad!\n" +
+        `${guesses.length - 1} lépést használtál.\n` +
         `A legrövidebb megoldás ${min_steps} lépés.`,
     );
   }
