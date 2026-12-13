@@ -71,6 +71,7 @@ agyú
 áhít
 ahol
 aids
+aisz
 ajaj
 ajak
 ájer
@@ -150,6 +151,8 @@ amim
 amin
 amit
 ámít
+ámon
+ámor
 ampa
 ámul
 amur
@@ -207,6 +210,7 @@ argó
 árok
 áron
 árpa
+árpi
 arra
 árra
 árrá
@@ -314,9 +318,11 @@ bani
 bánj
 bank
 bánk
+bánó
 bánt
 bárd
 bari
+baró
 báró
 bárt
 basa
@@ -324,6 +330,7 @@ basz
 bató
 báty
 báva
+bazi
 bead
 beás
 bebé
@@ -375,6 +382,8 @@ bidé
 bige
 bika
 bili
+biom
+bíra
 bírd
 bírj
 biró
@@ -385,10 +394,13 @@ bitó
 biza
 bízd
 bizi
+bízó
 bízz
+bláz
 blőd
 blog
 blúz
+boáz
 bobi
 boci
 bocs
@@ -421,6 +433,7 @@ bora
 bóra
 bőre
 bori
+böri
 bors
 bort
 bórt
@@ -437,11 +450,15 @@ brit
 bróm
 brum
 bubi
+bubó
+buci
 buda
 budi
 büdi
+búék
 büfé
 búgj
+búgó
 buja
 búja
 bújd
@@ -449,18 +466,22 @@ bújj
 bújó
 bujt
 bújt
+buké
 buki
 bukj
 bükk
 bukó
 bula
 buli
+bumm
 bűne
 bűnt
 bura
 búra
 búrt
+bürü
 busa
+busó
 busz
 buta
 búvó
@@ -485,6 +506,7 @@ cenk
 cent
 cesz
 chat
+chia
 chip
 cián
 cica
@@ -538,7 +560,6 @@ csűr
 cucc
 cuki
 cumi
-cúnt
 daca
 daci
 dada
@@ -593,6 +614,7 @@ díva
 dobd
 dobj
 dobó
+dodó
 döfd
 döfi
 döfj
@@ -611,6 +633,7 @@ döng
 dönt
 dóra
 dőre
+dóri
 dötk
 drog
 drón
@@ -627,6 +650,7 @@ dúlt
 duma
 duna
 dűne
+durr
 dúzs
 dzsé
 ebbe
@@ -656,6 +680,7 @@ edén
 édes
 edét
 edit
+edna
 edzd
 edzi
 edző
@@ -697,6 +722,7 @@ egye
 éhen
 éhes
 ehet
+ehol
 ehül
 éjek
 éjen
@@ -723,6 +749,7 @@ ekhó
 ékkő
 ékük
 elad
+elán
 elás
 eléd
 éled
@@ -778,12 +805,15 @@ elűz
 elve
 élve
 elvi
+elvű
+elza
 emel
 emez
 emik
 emil
 emír
 emlő
+emma
 emőd
 emse
 énbe
@@ -824,6 +854,7 @@ eres
 eret
 erez
 érez
+erik
 érik
 érje
 érme
@@ -873,10 +904,13 @@ eszű
 etán
 etap
 étek
+etel
 étel
 éter
 etet
+etil
 étke
+etre
 ette
 etűd
 etus
@@ -898,6 +932,7 @@ evez
 evőt
 évre
 évük
+évül
 évvé
 exon
 ezán
@@ -909,6 +944,7 @@ faág
 fába
 fach
 fadd
+faék
 fagy
 fáid
 fáig
@@ -926,6 +962,7 @@ fájl
 fájó
 fajt
 fájt
+fajú
 fakk
 fakó
 fala
@@ -998,6 +1035,7 @@ fiai
 fial
 fiam
 fias
+fiat
 fiát
 fika
 filc
@@ -1019,10 +1057,14 @@ fiút
 fizu
 flex
 flór
+főág
 főbb
+főbe
 foci
 föci
 född
+főér
+főfa
 foga
 fogd
 fogj
@@ -1038,6 +1080,7 @@ föld
 fölé
 folt
 foly
+főmű
 fond
 főni
 fonj
@@ -1054,6 +1097,7 @@ fost
 fősz
 fotó
 főtt
+főúr
 főút
 foxi
 főzd
@@ -1068,11 +1112,15 @@ fuga
 fúga
 füge
 függ
+fűíz
 fújd
 fujj
 fújj
+fújó
 füle
+füli
 fúlj
+fúló
 fúlt
 fülű
 fura
@@ -1104,6 +1152,7 @@ gála
 gall
 gané
 gang
+gáti
 gáza
 gazt
 gázt
@@ -1122,8 +1171,10 @@ geze
 gida
 giga
 gimi
+gina
 gisz
 gitt
+gíza
 gizi
 gnóm
 gnúk
@@ -1145,6 +1196,7 @@ góré
 górj
 görl
 gőte
+grác
 gráf
 gríz
 gróf
@@ -1162,12 +1214,15 @@ guru
 guta
 guti
 gúzs
+güzü
 gyál
 gyám
 gyár
+gyed
 gyep
 gyér
 gyes
+gyik
 gyík
 gyök
 gyom
@@ -1175,6 +1230,7 @@ gyón
 győr
 győz
 gyúl
+gyűl
 gyúr
 gyűr
 hada
@@ -1273,6 +1329,7 @@ hízó
 hízz
 hóba
 hobó
+hoci
 hogy
 hohó
 hője
@@ -1299,9 +1356,11 @@ hóvá
 hozd
 hozó
 hozz
+huba
 hűbb
 hűen
 húga
+hugó
 húgy
 hűha
 hűhó
@@ -1311,6 +1370,7 @@ hűlt
 huny
 húrt
 húsa
+husi
 huss
 húst
 húsú
@@ -1361,6 +1421,7 @@ igés
 igét
 igéz
 iglu
+igor
 igya
 ihaj
 ihar
@@ -1399,6 +1460,7 @@ inak
 inal
 inam
 inas
+ince
 inda
 infó
 ínfű
@@ -1438,6 +1500,7 @@ irha
 írja
 írje
 irka
+irma
 írna
 írná
 írni
@@ -1460,6 +1523,7 @@ isik
 isim
 isin
 isit
+isme
 isti
 ital
 itat
@@ -1470,15 +1534,19 @@ ivar
 ivás
 ívás
 ívek
+ível
+íves
 ívet
 ívét
 ívik
 ivók
 ivor
+ivós
 ízed
 ízei
 izék
 ízek
+izél
 ízem
 ízes
 izét
@@ -1500,6 +1568,7 @@ járó
 járt
 jásd
 jász
+jatt
 java
 jáva
 jegy
@@ -1538,9 +1607,11 @@ juta
 jutó
 kaba
 kába
+kábé
 kacs
 kádi
 kaik
+káin
 kaja
 kaka
 káka
@@ -1679,6 +1750,7 @@ köde
 kofa
 kohó
 koki
+köki
 kokó
 kóla
 köll
@@ -1733,7 +1805,9 @@ közé
 közi
 közt
 krém
+krím
 króm
+kszí
 kuba
 kuka
 kuki
@@ -1764,6 +1838,7 @@ laci
 lacó
 láda
 lágy
+lájk
 lajt
 lakd
 lakj
@@ -1859,6 +1934,7 @@ líra
 lóba
 lobé
 lóca
+lőcs
 lődd
 lófő
 lógj
@@ -1881,6 +1957,7 @@ lopó
 lóra
 lord
 lóré
+lőre
 lóri
 lóss
 lösz
@@ -1896,6 +1973,7 @@ lövi
 lövő
 lufi
 luka
+lüke
 lump
 lyuk
 mába
@@ -1939,6 +2017,7 @@ máté
 matt
 mává
 maxi
+máza
 mécs
 megy
 mégy
@@ -2021,7 +2100,10 @@ most
 mozi
 mszp
 mudi
+műfa
 muff
+műfű
+mukk
 műkő
 múlj
 múló
@@ -2065,6 +2147,7 @@ neon
 népe
 népi
 nerc
+néró
 nesz
 nett
 neve
@@ -2080,7 +2163,9 @@ nini
 nipp
 nitt
 nívó
+nőág
 nőbe
+nőci
 nődd
 nőét
 noha
@@ -2093,6 +2178,7 @@ nőin
 nőit
 nője
 nőké
+nóna
 nőne
 nőni
 nőnk
@@ -2111,6 +2197,7 @@ növi
 növő
 noxa
 nózi
+nudi
 nuku
 nusi
 nyáj
@@ -2234,6 +2321,7 @@ olts
 omán
 ómen
 omló
+ömlő
 omol
 ömöl
 ónba
@@ -2317,6 +2405,7 @@ ortt
 ősbe
 ósdi
 ősei
+ősfa
 ősig
 öskü
 oslo
@@ -2446,6 +2535,7 @@ pián
 piás
 piát
 pici
+piha
 pihe
 pika
 piké
@@ -2492,13 +2582,16 @@ prím
 prof
 prűd
 pszi
+pszt
 puff
+pufi
 puha
 puki
 pukk
 puli
 pult
 puma
+pumi
 púpú
 purc
 püré
@@ -2613,11 +2706,14 @@ róva
 rovó
 rozé
 rozs
+ruci
+rudi
 rúgj
 rugó
 rúgó
 rügy
 ruha
+rúna
 rúzs
 saci
 sági
@@ -2637,6 +2733,7 @@ sasa
 sásd
 sast
 satu
+saul
 sava
 savó
 scsi
@@ -2708,6 +2805,7 @@ sóvá
 sózd
 sózz
 spam
+span
 spin
 spór
 srác
@@ -2726,11 +2824,13 @@ sülj
 sült
 súly
 suna
+süni
 sünt
 suny
 surc
 sűrű
 süss
+süsü
 suta
 süti
 sütő
@@ -2771,6 +2871,7 @@ szír
 szít
 sziú
 szív
+szja
 szob
 szög
 szőj
@@ -2872,6 +2973,7 @@ tevé
 téve
 tévé
 tevő
+tévő
 thai
 tibi
 tied
@@ -2885,6 +2987,8 @@ tipp
 tóba
 több
 tőbe
+tofu
+tófű
 tóga
 togo
 tőgy
@@ -2894,6 +2998,7 @@ tojd
 tojj
 tojó
 toka
+tóka
 töke
 tőke
 tökű
@@ -2909,6 +3014,7 @@ tomi
 tömi
 tömj
 tömő
+tóni
 tönk
 topp
 tóra
@@ -2917,6 +3023,7 @@ töri
 törj
 toró
 törő
+törp
 tort
 tört
 tőrt
@@ -2959,6 +3066,7 @@ túrd
 tűrd
 tűre
 turf
+turi
 tűri
 túrj
 tűrj
@@ -2978,6 +3086,7 @@ tűzi
 tűző
 tűzz
 tyúk
+ubul
 uccu
 üdít
 údok
@@ -2991,6 +3100,7 @@ ugró
 ugye
 ügye
 uhuk
+ühüm
 uhun
 uhut
 újak
@@ -3042,6 +3152,7 @@ unva
 urad
 urak
 ural
+urál
 uram
 urán
 uras
@@ -3092,6 +3203,7 @@ utaz
 utca
 üteg
 ütem
+ütér
 ütés
 ütik
 útja
@@ -3107,6 +3219,7 @@ utol
 ütöm
 ütőm
 úton
+útőr
 ütős
 ütőt
 útra
@@ -3115,6 +3228,9 @@ utol
 üveg
 üzem
 üzen
+üzér
+űzés
+űzet
 üzik
 űzik
 űzne
@@ -3127,6 +3243,7 @@ utol
 űzöl
 űzöm
 uzsa
+uzsi
 űzte
 űzve
 űzze
@@ -3162,12 +3279,14 @@ várt
 vasa
 vass
 váza
+vébé
 vécé
 vedd
 védd
 védi
 védj
 védő
+vega
 vége
 végh
 végi
@@ -3257,9 +3376,12 @@ zebu
 zeke
 zene
 zeng
+zénó
 zéró
+zéta
 zics
 zirc
+zita
 zizi
 zöld
 zoli
@@ -3274,6 +3396,7 @@ zsúp
 zsúr
 zúgj
 zúgó
+zuhé
 zümm
 zűrt
 zúza

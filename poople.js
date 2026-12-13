@@ -42,7 +42,6 @@ function initGame(wordlist) {
   guesses = [todays_word];
   min_steps =
     levels.findIndex((level) => level[all_words.indexOf(todays_word)]) + 1;
-  console.log(min_steps);
   updateBoard();
 }
 
@@ -122,6 +121,11 @@ function submitGuess() {
   guesses.push(guess);
   if (guess === goal) {
     won = true;
+    alert(
+      "Győztél.\n" +
+        `${guesses.length - 1} lépésben oldottad meg.\n` +
+        `A legrövidebb megoldás ${min_steps} lépés.`,
+    );
   }
   guess = "";
 }
